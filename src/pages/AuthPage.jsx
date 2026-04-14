@@ -35,7 +35,6 @@ export default function AuthPage() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-50">
       <div className="bg-white p-8 rounded-2xl shadow-md w-full max-w-md">
-        {/* Title */}
         <h1 className="text-2xl font-bold text-center text-gray-800 mb-2">
           {isLogin ? "Welcome back" : "Create an account"}
         </h1>
@@ -43,16 +42,13 @@ export default function AuthPage() {
           {isLogin ? "Login to your account" : "Register to get started"}
         </p>
 
-        {/* Error message */}
         {error && (
           <div className="bg-red-50 text-red-600 text-sm px-4 py-3 rounded-lg mb-4">
             {error}
           </div>
         )}
 
-        {/* Form */}
         <form onSubmit={handleSubmit} className="space-y-4">
-          {/* Name field — only for register */}
           {!isLogin && (
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-1">
@@ -69,7 +65,6 @@ export default function AuthPage() {
             </div>
           )}
 
-          {/* Email */}
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-1">
               Email
@@ -84,7 +79,6 @@ export default function AuthPage() {
             />
           </div>
 
-          {/* Password */}
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-1">
               Password
@@ -99,7 +93,6 @@ export default function AuthPage() {
             />
           </div>
 
-          {/* Submit button */}
           <button
             type="submit"
             disabled={loading}
@@ -109,7 +102,6 @@ export default function AuthPage() {
           </button>
         </form>
 
-        {/* Toggle between login and register */}
         <p className="text-center text-sm text-gray-500 mt-6">
           {isLogin ? "Don't have an account?" : "Already have an account?"}{" "}
           <button

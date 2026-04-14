@@ -5,6 +5,12 @@
       "password": "$2a$10$Ex7d7HLA5EjoGmCU4KIXSeLdY1dU6DDvKNK96bQ8G/AK6mK0fAFfW",
       "name": "youssef",
       "id": 1
+    },
+    {
+      "email": "youssef@gmail.com",
+      "password": "$2a$10$M3btyHCSmYtldsNo7/cEWuRWLKw77BsMtr48EWebKNAC3nY7dSOxu",
+      "name": "youssefemad",
+      "id": 2
     }
   ],
   "posts": [

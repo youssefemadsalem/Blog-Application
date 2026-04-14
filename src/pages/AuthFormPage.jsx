@@ -55,7 +55,7 @@ export default function PostFormPage() {
       }
       navigate("/");
     } catch (err) {
-      alert("Error saving post. Make sure the server is running.");
+      alert("Error saving post. Make sure the server is running.", err);
     } finally {
       setLoading(false);
     }
@@ -71,7 +71,6 @@ export default function PostFormPage() {
       </h1>
 
       <form onSubmit={handleSubmit} className="space-y-5">
-        {/* Title */}
         <div>
           <label className="block text-sm font-medium text-gray-700 mb-1">
             Title
@@ -86,7 +85,6 @@ export default function PostFormPage() {
           />
         </div>
 
-        {/* Image URL */}
         <div>
           <label className="block text-sm font-medium text-gray-700 mb-1">
             Image URL
@@ -101,7 +99,6 @@ export default function PostFormPage() {
           />
         </div>
 
-        {/* Description */}
         <div>
           <label className="block text-sm font-medium text-gray-700 mb-1">
             Description
@@ -116,7 +113,6 @@ export default function PostFormPage() {
           ></textarea>
         </div>
 
-        {/* Actions */}
         <div className="flex gap-3 pt-4">
           <button
             type="button"

@@ -15,7 +15,7 @@ export default function Home() {
       const res = await api.get("/posts");
       setPosts(res.data);
     } catch (err) {
-      setError("Failed to load posts. Is the server running?");
+      setError("Failed to load posts. Is the server running?", err);
     } finally {
       setLoading(false);
     }
@@ -31,11 +31,10 @@ export default function Home() {
       await api.delete(`/posts/${id}`);
       setPosts(posts.filter((p) => p.id !== id));
     } catch (err) {
-      alert("Failed to delete post.");
+      alert("Failed to delete post.", err);
     }
   };
 
-  // Loading state
   if (loading) {
     return (
       <div className="flex justify-center items-center min-h-75">
@@ -44,7 +43,6 @@ export default function Home() {
     );
   }
 
-  // Error state
   if (error) {
     return (
       <div className="flex justify-center items-center min-h-75">
@@ -53,7 +51,6 @@ export default function Home() {
     );
   }
 
-  // Empty state
   if (posts.length === 0) {
     return (
       <div className="flex flex-col justify-center items-center min-h-75 gap-4">
@@ -72,20 +69,17 @@ export default function Home() {
 
   return (
     <div>
-      {/* Page header */}
       <div className="flex items-center justify-between mb-8">
         <h1 className="text-3xl font-bold text-gray-800">Latest Posts</h1>
         <span className="text-sm text-gray-400">{posts.length} posts</span>
       </div>
 
-      {/* Posts grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {posts.map((post) => (
           <PostCard key={post.id} post={post} onDelete={handleDelete} />
         ))}
       </div>
 
-      {/* Floating Add Button — only for logged in users */}
       {user && (
         <Link
           to="/post/new"

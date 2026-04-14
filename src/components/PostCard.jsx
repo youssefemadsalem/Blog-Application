@@ -8,7 +8,6 @@ export default function PostCard({ post, onDelete }) {
 
   return (
     <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col hover:shadow-md transition">
-      {/* Image */}
       <img
         src={post.imageUrl}
         alt={post.title}
@@ -18,19 +17,15 @@ export default function PostCard({ post, onDelete }) {
         }}
       />
 
-      {/* Content */}
       <div className="p-4 flex flex-col flex-1">
-        {/* Title */}
         <h2 className="text-lg font-bold text-gray-800 mb-2 line-clamp-2">
           {post.title}
         </h2>
 
-        {/* Description */}
         <p className="text-gray-500 text-sm line-clamp-3 flex-1">
           {post.description}
         </p>
 
-        {/* Author */}
         <div className="flex items-center gap-2 mt-4">
           <div className="w-7 h-7 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-xs font-bold">
             {post.authorName?.charAt(0).toUpperCase()}
@@ -38,7 +33,6 @@ export default function PostCard({ post, onDelete }) {
           <span className="text-sm text-gray-500">{post.authorName}</span>
         </div>
 
-        {/* Edit / Delete — only for the post owner */}
         {isOwner && (
           <div className="flex gap-2 mt-4 pt-4 border-t border-gray-100">
             <Link
