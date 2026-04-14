@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "email": "youssefemad@gmail.com",
+      "password": "$2a$10$Ex7d7HLA5EjoGmCU4KIXSeLdY1dU6DDvKNK96bQ8G/AK6mK0fAFfW",
+      "name": "youssef",
+      "id": 1
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "My First Blog Post",
+      "description": "This is a sample post to get you started with the blog app.",
+      "imageUrl": "https://picsum.photos/seed/post1/600/400",
+      "authorName": "Admin",
+      "userId": "1"
+    },
+    {
+      "id": "2",
+      "title": "Learning React in 2025",
+      "description": "React continues to be one of the most popular frontend frameworks.",
+      "imageUrl": "https://picsum.photos/seed/post2/600/400",
+      "authorName": "Admin",
+      "userId": "1"
+    },
+    {
+      "title": "angular",
+      "description": "the new angular 22",
+      "imageUrl": "data:image/png;base64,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",
+      "userId": 1,
+      "authorName": "youssef",
+      "id": "b_WZOjM"
+    }
+  ]
+}
