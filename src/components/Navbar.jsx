@@ -14,7 +14,7 @@ export default function Navbar() {
     <nav className="bg-white shadow-sm sticky top-0 z-50">
       <div className="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
         <Link to="/" className="text-xl font-bold text-blue-600">
-          📝 BlogApp
+          BlogApp
         </Link>
 
         <div className="flex items-center gap-4">
